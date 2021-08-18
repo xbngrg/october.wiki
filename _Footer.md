@@ -1,1 +1,1 @@
-Test
+Find our style guide @ https://javascript.info/coding-style
