@@ -1,1 +1,1 @@
-![Sample of current drawing style](https://imgur.com/a/TsE9ZV2)
+![Sample of current drawing style](https://i.imgur.com/Bq5h6Sk.png)
