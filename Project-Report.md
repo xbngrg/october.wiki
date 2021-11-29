@@ -17,9 +17,13 @@ Our initial outline for the project therefore involved:
 Even though parts 3. and 4. never came to fruition, the work on the drawing features and machine learning would constitute the fundamental building blocks of the final project.
 
 ## 3. Sandbox project: First prototype of drawing feature and shape classifier (circles, squares, triangles)
-
+We began working asychonously on our outlined sandbox concept with regular digital meetings to discuss the next steps and progress so far. The following section will cover the relevant steps during this stage of development. 
   ### 3.1 Development of drawing, encountered issues, and fixes  
+The implementation of a canvas for drawing seemed like a good place to start. It was and remains a central part of the project as well as being a relativly simple feature to code. The process of programming the canvas functions served the additional purpose of introducing us to the logic of javascript. By experimenting with how we could make drawing work elegantly we got used to working with javascript and our shared workflow. Even so, a canvas with the ability to draw proved more complex than we at first anticipated. [drawing in straight lines or free, extra buttons, clearing the screen, saving the image, etc.]
   ### 3.2 Development of ML classification - including data set creation (Processing), training, testing, issues, and fixes, trigonometry
+Image classification through a ML algorithm was the next major feature we wanted to implement early on. This was paramount to testing the efficacy of the code related to creating a training data set, the interaction with the drawing feature, and experimenting with our options in using the results. Here our knowledge from the seminar session and further consulting of Daniel Shiffman's videos on ML were a significant part of succesfully implementing ML into our project. The neccessary code for this was soon in place but training it became the challenging focus of our attention. We had drawn up a long list of possible shapes for the sandbox, most of which would never be implemented. Thinking of easily recognizable and distinct shapes we landed on circles, squares, and triangles as the inital three. A data set for training the ML algorithm could not contain hundreds of identical triangles though, so we took to randomizing the shapes parameters to automatically create varied shapes while still falling into the clear categories. 
+  ### 3.3 Structure 
+
 
 ## 4. Final project development 
   ### 4.0 Inspiration
