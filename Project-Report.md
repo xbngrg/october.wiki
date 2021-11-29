@@ -26,11 +26,17 @@ Image classification through a ML algorithm was the next major feature we wanted
 As the project quickly grew in size and complexity we had to reconsider our organisational structure. Splitting larger files apart and renaming them to more accuartely reflect their role and function contained was inevitable. These early stages saw multiple restructurings during the iterative process that eventually resulted in the file structure that remained somewhat consistent for the rest of development, barring the additional files and folders that were to be added to this fundamental structure.
 
 ## 4. Final project development 
+This segment reviews the reworking of the initial concept outlined above into what would become the final project.
   ### 4.0 Inspiration
+
   ### 4.1 Salvaging the existing code - where did changes need to be made and what could be kept unaltered 
+
   ### 4.2 Altered drawing feature to accommodate leaves 
+
   ### 4.3 Creating the trees 
+
   ### 4.4 Re-training the model on leaves 
+
   ### 4.5 Naming the tree 
 
 ## 5. Limitations / Potential developments
