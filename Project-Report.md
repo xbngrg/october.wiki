@@ -20,3 +20,5 @@ During the seminar we independently began conceptualizing our projects while lea
   ### 5.5 Naming the tree 
 
 ## 6. Conclusion/ Final notes 
+
+## 7. Readme
