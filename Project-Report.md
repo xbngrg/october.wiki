@@ -13,6 +13,7 @@ Our initial outline for the project therefore involved:
 2. a trained ML neural network to recognize the shape;
 3. an algorithm for deriving shape characteristics based on the NN's output;
 4. a simulation of physics which would animate the shapes to interact with each other in novel ways every time.
+
 Even though parts 3. and 4. never came to fruition, the work on the drawing features and machine learning would constitute the fundamental building blocks of the final project.
 
 ## 3. Sandbox project: First prototype of drawing feature and shape classifier (circles, squares, triangles)
