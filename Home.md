@@ -1,5 +1,0 @@
-### 'October' documentation
-
-## Readme
-
-## License
