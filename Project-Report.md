@@ -1,6 +1,6 @@
 # Outline:
 ## 1. Introduction to the project and assignement
-During the course of the seminar "New Digital Literacy - From GOFAI to ML" we discussed the emergence of machine learning (ML) from a theoretical standpoint that covered everything from its history to its application. The second focus of this seminar was the practical application of the discussed theory by development our own neural networks (NNs) using ML5 (Javascript). Both sides of this seminar were directed towards the development of an artistic project that makes use of machine learning. This report will cover the development process of the joint ML project by Giorgino Serbuciano (lol) and Kadir Daniel Arslan.  
+During the course of the seminar "New Digital Literacy - From GOFAI to ML" we discussed the emergence of machine learning (ML) from a theoretical standpoint that covered everything from its history to its application. The second focus of this seminar was the practical application of the discussed theory by development our own neural networks (NNs) using ML5 (Javascript). Both sides of this seminar were directed towards the development of an artistic project that makes use of machine learning. This report will cover the development process of the joint ML project by Şerban-Aurelian Gorga and Kadir Daniel Arslan.  
 
 ## 2. Inspirations and first ideas (conceptualizing) - which ideas were discarded, when, and why
 
