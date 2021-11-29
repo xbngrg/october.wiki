@@ -1,4 +1,4 @@
-### **Dealing with cross-origin errros**
+# **Dealing with cross-origin errros**
 If you get an error like this,
 `p5.js says: It looks like there was a problem loading your JSON file... Uncaught TypeError: Failed to fetch`, you are dealing with a **cross-origin error**. It is likely that you are running the sketch from file rather than through a local server. You can check if this is the case in your current debug session: If the address looks something like `file:///home/giorginoserbuciano/p5aiui/index.html`, then you'll need to set up a local server.
 Follow these instructions; once you're done, your address should read something like `http://localhost:5500/`:
@@ -9,7 +9,7 @@ This file contains the VS Code launch configuration that accompanies the setup -
 
 https://github.com/GiorginoSerbuciano/p5aiui/blob/5aab84e89226bda55af8cfafd4f53949863ad202/.vscode/launch.json
 
-### Styleguide
+# Styleguide
 
 A space in the following cases:
 - between parameters or arguments
@@ -25,9 +25,7 @@ Naming:
 camelCase within the code
 naming_with_underscores for the file names (--> re-name them?)
 
-
-
-### 'Zoom' effect
+# 'Zoom' effect
 
 This effect is produced by blowing up the x- and y-mouse coordinates up 20 times; drawing is only possible in the upper right corner and is very "coarse".
 
