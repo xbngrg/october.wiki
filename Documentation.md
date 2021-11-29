@@ -1,9 +1,8 @@
 # Readme
  by KDArslan and GiorginoSerbuciano. 2021.
 # License
-OCTOBER: An ml5.js, p5.js & processing artistic project.
+    OCTOBER: An ml5.js, p5.js & processing artistic project.
     Copyright (C) 2021 GiorginoSerbuciano & KDArslan
-
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
