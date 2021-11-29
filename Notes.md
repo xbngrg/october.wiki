@@ -8,3 +8,9 @@ https://github.com/processing/p5.js/wiki/Local-server#vs-code-live-server
 This file contains the VS Code launch configuration that accompanies the setup -- it should already be on your computer if you have pulled `main`:
 
 https://github.com/GiorginoSerbuciano/p5aiui/blob/5aab84e89226bda55af8cfafd4f53949863ad202/.vscode/launch.json
+
+### 'Zoom' effect
+
+This effect is produced by blowing up the x- and y-mouse coordinates up 20 times; drawing is only possible in the upper right corner and is very "coarse".
+
+![Sample of current drawing style](https://i.imgur.com/Bq5h6Sk.png)
