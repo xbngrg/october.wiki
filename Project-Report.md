@@ -62,3 +62,5 @@ To start us off, we forked [Daniel Shiffman's p5.js fractal tree](https://github
 ## 6. Conclusion / Final notes 
 
 ## 7. Readme
+
+## 8. Sources
