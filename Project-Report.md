@@ -83,3 +83,10 @@ The october-project in its current implementation contains all the critical part
 ## 7. Readme
 
 ## 8. Sources
+
+[p5.js reference](https://p5js.org/reference/)
+[Processing reference](https://processing.org/reference)
+[ml5.js reference](https://learn.ml5js.org/#/reference/index)
+[The Coding Train](https://thecodingtrain.com/)
+[VS Code Live Server for p5.js](https://github.com/processing/p5.js/wiki/Local-server#vs-code-live-server)
+[JavaScript Styleguide](https://javascript.info/coding-style)
