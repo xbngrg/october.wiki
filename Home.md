@@ -1,1 +1,1 @@
-Welcome to the october wiki!
+Welcome!
